@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solar sizing calculator</title>
+<meta name="claude:search" content="An off-grid solar sizing calculator. Enter appliances, battery block and panel size to get battery series and parallel layout, panel count, daily energy balance and warnings. Imports and exports JSON.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+<main>
+<h1>Solar sizing calculator</h1>
+<section id="out" aria-live="polite"></section>
+<section><h2>Appliances</h2><div id="loads"></div><div class="row"><button id="add">Add appliance</button></div></section>
+<section><h2>System</h2><div class="grid" id="system"></div></section>
+<section><h2>Battery block and panel</h2><div class="grid" id="parts"></div></section>
+<section><h2>JSON</h2><textarea id="json" aria-label="Sizing JSON" spellcheck="false"></textarea>
+<div class="row"><button id="exp">Show current JSON</button><button id="copy">Copy</button><button id="imp">Load pasted JSON</button><button id="reset">Reset to example</button></div><p id="note" role="status"></p></section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
